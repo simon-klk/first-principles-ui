@@ -1,5 +1,6 @@
 # First Principles UI
 Inspired by https://www.youtube.com/watch?v=HA4yB_sd62Q from Tim Gabe
+
 `first-principles-ui` is a compact skill for designing product interfaces that do not just copy category defaults.
 
 It focuses on four recurring UI moves:
