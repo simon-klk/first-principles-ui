@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Principles UI"
+  short_description: "Design distinctive app interfaces"
+  default_prompt: "Use $first-principles-ui to design a distinctive app interface from first principles."
